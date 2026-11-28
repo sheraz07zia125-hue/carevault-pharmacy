@@ -1,0 +1,6 @@
+{
+  "name": "CareVault Pharmacy",
+  "description": "Modern online pharmacy storefront with curated clinical essentials, instant WhatsApp ordering, and an admin catalog manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
